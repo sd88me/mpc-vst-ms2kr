@@ -19,5 +19,12 @@
     "firmware": "MPC OS 3.10.1",
     "date": "2026-12-20",
     "note": "Icon-only release (Sounds mode tile and Track Edit icon): same plugin files as 0.2.1, tested on this device on 2026-11-18."
+  },
+  {
+    "version": "0.2.3",
+    "device": "MPC Live III (Gen2)",
+    "firmware": "MPC OS (az0x 5.0.18)",
+    "date": "2026-12-26",
+    "note": "The release's ms2kr.so (byte-identical), swapped into an installed 0.2.2: boots, 12 program steps, held chords, meters move. Loading it takes about 250 MB of RAM. Dropouts still occur on fast program changes and while screens load (0.2.2 logs them too; not compared like for like). Offline: a 14 s render with 11 program changes is bit-identical to 0.2.2's engine. Not tried: the release zips on a device, project save and reload."
   }
 ]

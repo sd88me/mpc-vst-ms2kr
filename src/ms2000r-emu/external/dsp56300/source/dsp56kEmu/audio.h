@@ -274,7 +274,7 @@ namespace dsp56k
 		auto& getAudioOutputs() { return m_audioOutputs; }
 
 	public:
-		static constexpr uint32_t RingBufferSize = 8192 * 4;
+		static constexpr uint32_t RingBufferSize = 4096;
 
 	protected:
 		void readRXimpl(RxFrame& _values);
